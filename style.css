@@ -794,3 +794,28 @@ body {
   background: linear-gradient(135deg, #d9aa4f, #e8c06c);
   color: #071526;
 }
+/* NAVIGATION VISIBILITY FIX */
+
+.nav-links a {
+  color: #dbe3ec !important;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #d9aa4f !important;
+}
+
+/* Contact navigation button */
+.nav-links a.nav-button {
+  background: #d9aa4f;
+  color: #071526 !important;
+  border: 1px solid #d9aa4f;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.nav-links a.nav-button:hover {
+  background: #e8c06c;
+  color: #071526 !important;
+}
