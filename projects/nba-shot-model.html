@@ -1,0 +1,736 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="NBA shot probability predictive modeling
+        project by Jefferson Mitchell.">
+
+  <title>NBA Shot Probability Model | Jefferson Mitchell</title>
+
+  <link rel="stylesheet" href="project.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+
+  <nav class="project-nav">
+    <div class="container nav-container">
+
+      <a href="../index.html" class="brand">
+        <span class="logo-circle">JM</span>
+        <span>Jefferson Mitchell</span>
+      </a>
+
+      <a href="../index.html#portfolio" class="back-button">
+        &larr; Back to Portfolio
+      </a>
+
+    </div>
+  </nav>
+
+  <!-- PROJECT HERO -->
+
+  <header class="project-hero">
+    <div class="container">
+
+      <div class="project-eyebrow">
+        Data Science &amp; Machine Learning
+      </div>
+
+      <h1>NBA Shot Probability Model</h1>
+
+      <p class="project-description">
+        Leveraging player tracking data, feature engineering,
+        and predictive analytics to estimate the probability
+        of successful NBA shot attempts.
+      </p>
+
+      <span class="project-badge">
+        Completed Project | 2026
+      </span>
+
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+
+  <main class="project-main">
+    <div class="container">
+
+      <!-- PERFORMANCE METRICS -->
+
+      <div class="metrics-grid">
+
+        <div class="metric-card">
+          <span class="metric-value">213,977</span>
+          <span class="metric-label">Predictions Generated</span>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">0.671</span>
+          <span class="metric-label">Cross-Validated AUC</span>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">64.0%</span>
+          <span class="metric-label">Model Accuracy</span>
+        </div>
+
+        <div class="metric-card">
+          <span class="metric-value">0.626</span>
+          <span class="metric-label">Log Loss</span>
+        </div>
+
+      </div>
+
+      <!-- PROJECT OVERVIEW -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          01 — Project Overview
+        </div>
+
+        <h2>Understanding Shot Success</h2>
+
+        <p>
+          This project was developed as part of a professional
+          basketball analytics internship application.
+          The objective was to build a predictive model
+          capable of estimating the probability that an NBA
+          shot attempt would result in a made basket.
+        </p>
+
+        <p>
+          Using player tracking and shot-level data, I explored
+          how offensive positioning, defensive pressure,
+          player movement, and game conditions influence
+          shot outcomes.
+        </p>
+
+        <p>
+          The project provided an opportunity to apply
+          statistical analysis, machine learning, and
+          structured problem-solving to professional
+          sports analytics.
+        </p>
+
+      </section>
+
+      <!-- PROBLEM STATEMENT -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          02 — Problem Statement
+        </div>
+
+        <h2>Moving Beyond Traditional Shooting Statistics</h2>
+
+        <p>
+          Traditional shooting percentages describe historical
+          performance but do not fully account for the
+          circumstances surrounding individual shot attempts.
+        </p>
+
+        <p>
+          Two shots taken from the same location may have
+          substantially different probabilities of success
+          depending on defensive positioning, shooter movement,
+          available time, and shot type.
+        </p>
+
+        <p>
+          The challenge was to develop a model that incorporated
+          these contextual variables and produced a probability
+          between zero and one for each shot attempt.
+        </p>
+
+      </section>
+
+      <!-- TOOLS AND TECHNOLOGIES -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          03 — Technical Capabilities
+        </div>
+
+        <h2>Tools &amp; Technologies</h2>
+
+        <div class="tech-stack">
+
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">pandas</span>
+          <span class="tech-tag">scikit-learn</span>
+          <span class="tech-tag">Matplotlib</span>
+          <span class="tech-tag">OpenRefine</span>
+          <span class="tech-tag">Orange</span>
+          <span class="tech-tag">Git</span>
+          <span class="tech-tag">Machine Learning</span>
+          <span class="tech-tag">Feature Engineering</span>
+          <span class="tech-tag">Cross-Validation</span>
+          <span class="tech-tag">Predictive Analytics</span>
+
+        </div>
+
+      </section>
+
+      <!-- METHODOLOGY -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          04 — Methodology
+        </div>
+
+        <h2>Model Development Process</h2>
+
+        <div class="process-grid">
+
+          <article class="process-card">
+
+            <div class="process-number">01</div>
+
+            <h3>Data Exploration</h3>
+
+            <p>
+              Examined the supplied training and testing
+              datasets to understand variable definitions,
+              data distributions, missing values, and
+              relationships between shot characteristics
+              and outcomes.
+            </p>
+
+          </article>
+
+          <article class="process-card">
+
+            <div class="process-number">02</div>
+
+            <h3>Data Preparation</h3>
+
+            <p>
+              Evaluated data quality and prepared relevant
+              variables for predictive modeling using
+              OpenRefine, Orange, and Python.
+            </p>
+
+          </article>
+
+          <article class="process-card">
+
+            <div class="process-number">03</div>
+
+            <h3>Feature Engineering</h3>
+
+            <p>
+              Developed additional features describing
+              defender proximity and defensive closing
+              distance during the moments preceding
+              each shot attempt.
+            </p>
+
+          </article>
+
+          <article class="process-card">
+
+            <div class="process-number">04</div>
+
+            <h3>Model Comparison</h3>
+
+            <p>
+              Evaluated multiple machine learning approaches,
+              including logistic regression, random forest,
+              and gradient boosting, to compare predictive
+              performance.
+            </p>
+
+          </article>
+
+          <article class="process-card">
+
+            <div class="process-number">05</div>
+
+            <h3>Model Evaluation</h3>
+
+            <p>
+              Applied five-fold cross-validation to assess
+              model performance using AUC, classification
+              accuracy, and logarithmic loss.
+            </p>
+
+          </article>
+
+          <article class="process-card">
+
+            <div class="process-number">06</div>
+
+            <h3>Prediction Generation</h3>
+
+            <p>
+              Generated shot probability predictions for
+              the testing dataset and verified the output
+              structure, probability ranges, and shot
+              identifier alignment.
+            </p>
+
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- FEATURE ENGINEERING -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          05 — Feature Engineering
+        </div>
+
+        <h2>Capturing Defensive Pressure</h2>
+
+        <p>
+          A major component of this project involved
+          developing features that captured the changing
+          relationship between shooters and defenders
+          before a shot was released.
+        </p>
+
+        <div class="table-wrapper">
+
+          <table class="results-table">
+
+            <thead>
+              <tr>
+                <th>Engineered Feature</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>defdist_1sec</td>
+                <td>Defender distance one second before the shot</td>
+              </tr>
+
+              <tr>
+                <td>defdist_075sec</td>
+                <td>Defender distance 0.75 seconds before the shot</td>
+              </tr>
+
+              <tr>
+                <td>defdist_050sec</td>
+                <td>Defender distance 0.50 seconds before the shot</td>
+              </tr>
+
+              <tr>
+                <td>defdist_025sec</td>
+                <td>Defender distance 0.25 seconds before the shot</td>
+              </tr>
+
+              <tr>
+                <td>def_closing_1sec</td>
+                <td>Change in defender distance approaching shot release</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+      <!-- FEATURE IMPORTANCE -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          06 — Analytical Findings
+        </div>
+
+        <h2>What Influences Shot Success?</h2>
+        <div class="chart-container">
+  <canvas id="featureImportanceChart"
+          role="img"
+          aria-label="Bar chart showing feature importance">
+  </canvas>
+</div>
+
+        <p>
+          Permutation importance analysis identified shot
+          distance as the strongest predictive feature
+          in the final model. Shot type, shooter speed,
+          and defensive positioning also contributed
+          to predictive performance.
+        </p>
+
+        <div class="table-wrapper">
+
+          <table class="results-table">
+
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Feature</th>
+                <th>Permutation Importance</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>1</td>
+                <td>Shot Distance</td>
+                <td>0.1490</td>
+              </tr>
+
+              <tr>
+                <td>2</td>
+                <td>Shot Type</td>
+                <td>0.0116</td>
+              </tr>
+
+              <tr>
+                <td>3</td>
+                <td>Shooter Speed</td>
+                <td>0.0088</td>
+              </tr>
+
+              <tr>
+                <td>4</td>
+                <td>Contesting Defender Distance</td>
+                <td>0.0086</td>
+              </tr>
+
+              <tr>
+                <td>5</td>
+                <td>Defender Distance — 0.50 Seconds</td>
+                <td>0.0041</td>
+              </tr>
+
+              <tr>
+                <td>6</td>
+                <td>Horizontal Shot Location</td>
+                <td>0.0026</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+        <div class="project-note">
+          Feature importance describes the contribution of
+          individual variables to model performance.
+          It does not establish a causal relationship
+          between those variables and shot success.
+        </div>
+
+      </section>
+
+      <!-- MODEL PERFORMANCE -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          07 — Results
+        </div>
+
+        <h2>Cross-Validation Performance</h2>
+        <div class="chart-container">
+  <canvas id="crossValidationChart"
+          role="img"
+          aria-label="Line chart showing AUC across five validation folds">
+  </canvas>
+</div>
+
+        <p>
+          The final model demonstrated consistent performance
+          across five validation folds, with relatively
+          little variation in the reported evaluation metrics.
+        </p>
+
+        <div class="table-wrapper">
+
+          <table class="results-table">
+
+            <thead>
+              <tr>
+                <th>Validation Fold</th>
+                <th>AUC</th>
+                <th>Accuracy</th>
+                <th>Log Loss</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>Fold 1</td>
+                <td>0.6733</td>
+                <td>0.6419</td>
+                <td>0.6251</td>
+              </tr>
+
+              <tr>
+                <td>Fold 2</td>
+                <td>0.6703</td>
+                <td>0.6395</td>
+                <td>0.6266</td>
+              </tr>
+
+              <tr>
+                <td>Fold 3</td>
+                <td>0.6711</td>
+                <td>0.6398</td>
+                <td>0.6263</td>
+              </tr>
+
+              <tr>
+                <td>Fold 4</td>
+                <td>0.6727</td>
+                <td>0.6409</td>
+                <td>0.6256</td>
+              </tr>
+
+              <tr>
+                <td>Fold 5</td>
+                <td>0.6676</td>
+                <td>0.6384</td>
+                <td>0.6275</td>
+              </tr>
+
+              <tr>
+                <td><strong>Average</strong></td>
+                <td><strong>0.6710</strong></td>
+                <td><strong>0.6401</strong></td>
+                <td><strong>0.6262</strong></td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+        <h3 style="margin-top: 30px;">
+          Understanding the Results
+        </h3>
+
+        <p>
+          The AUC score indicates that the model developed
+          a meaningful ability to distinguish between made
+          and missed shots, although substantial uncertainty
+          remains in predicting individual shot outcomes.
+        </p>
+
+        <p>
+          Log loss was used to evaluate the quality of the
+          predicted probabilities, rather than relying
+          exclusively on classification accuracy.
+        </p>
+
+      </section>
+
+      <!-- FINAL DELIVERABLE -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          08 — Final Deliverable
+        </div>
+
+        <h2>Prediction Output</h2>
+
+        <p>
+          The completed model generated 213,977 individual
+          shot probability predictions. The final submission
+          contained the required shot identifiers and
+          corresponding predicted make probabilities.
+        </p>
+
+        <div class="table-wrapper">
+
+          <table class="results-table">
+
+            <thead>
+              <tr>
+                <th>Output Statistic</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>Total Predictions</td>
+                <td>213,977</td>
+              </tr>
+
+              <tr>
+                <td>Minimum Predicted Probability</td>
+                <td>4.25%</td>
+              </tr>
+
+              <tr>
+                <td>Maximum Predicted Probability</td>
+                <td>99.00%</td>
+              </tr>
+
+              <tr>
+                <td>Mean Predicted Probability</td>
+                <td>45.63%</td>
+              </tr>
+
+              <tr>
+                <td>Output Dimensions</td>
+                <td>213,977 rows × 2 columns</td>
+              </tr>
+
+              <tr>
+                <td>Shot Identifier Validation</td>
+                <td>Passed</td>
+              </tr>
+
+            </tbody>
+
+          </table>
+
+        </div>
+
+      </section>
+
+      <!-- LESSONS LEARNED -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          09 — Professional Development
+        </div>
+
+        <h2>Lessons Learned</h2>
+
+        <p>
+          This project reinforced the importance of
+          understanding the underlying data before
+          selecting a machine learning algorithm.
+        </p>
+
+        <ul>
+
+          <li>
+            Feature engineering can provide meaningful
+            context beyond the original dataset variables.
+          </li>
+
+          <li>
+            Model selection should consider multiple
+            evaluation metrics rather than accuracy alone.
+          </li>
+
+          <li>
+            Cross-validation provides a more reliable
+            assessment than a single validation split.
+          </li>
+
+          <li>
+            Predictive performance must be balanced
+            with interpretability and reproducibility.
+          </li>
+
+          <li>
+            Data validation is essential throughout
+            the analytical development process.
+          </li>
+
+        </ul>
+
+      </section>
+
+      <!-- FUTURE DEVELOPMENT -->
+
+      <section class="project-section">
+
+        <div class="section-label">
+          10 — Future Development
+        </div>
+
+        <h2>Opportunities for Improvement</h2>
+
+        <ul>
+
+          <li>
+            Explore additional temporal and spatial
+            player tracking features.
+          </li>
+
+          <li>
+            Evaluate probability calibration using
+            reliability diagrams and Brier scores.
+          </li>
+
+          <li>
+            Investigate additional model architectures
+            and hyperparameter optimization techniques.
+          </li>
+
+          <li>
+            Evaluate performance across different shot
+            types, locations, and defensive conditions.
+          </li>
+
+          <li>
+            Develop an interactive visualization using
+            independently sourced or synthetic data.
+          </li>
+
+        </ul>
+
+        <div class="project-note">
+          This case study presents a summary of my analytical
+          approach and reported model performance.
+          The original supplied datasets, submission
+          repository, and individual shot predictions
+          are not distributed through this website.
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="project-footer">
+    <div class="container">
+
+      <p>
+        Jefferson Mitchell |
+        Data Science &amp; Professional Portfolio
+      </p>
+
+      <a href="../index.html#portfolio">
+        &larr; Return to Projects &amp; Portfolio
+      </a>
+
+    </div>
+  </footer>
+
+<script src="nba-charts.js"></script>
+
+</body>
+</html>

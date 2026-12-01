@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690">
+
+  <rect width="1000" height="690" rx="20" fill="#f7f2e9"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="500" y="42" text-anchor="middle" font-size="27" font-weight="bold" fill="#071526">Entity Relationship Diagram</text>
+
+    <text x="500" y="70" text-anchor="middle" font-size="15" fill="#465568">Core Relational Database Structure</text>
+
+    <!-- RELATIONSHIP CONNECTORS -->
+
+    <path d="M500 310 V350 H240 V400" stroke="#a47b30" stroke-width="3" fill="none"/>
+
+    <path d="M500 350 H760 V400" stroke="#a47b30" stroke-width="3" fill="none"/>
+
+    <text x="512" y="333" font-size="16" font-weight="bold" fill="#071526">1</text>
+
+    <text x="253" y="390" font-size="16" font-weight="bold" fill="#071526">0..*</text>
+
+    <text x="773" y="390" font-size="16" font-weight="bold" fill="#071526">0..*</text>
+
+    <text x="330" y="341" text-anchor="middle" font-size="14" fill="#465568">Submits</text>
+
+    <text x="670" y="341" text-anchor="middle" font-size="14" fill="#465568">Requests</text>
+
+    <!-- USERS TABLE -->
+
+    <rect x="320" y="100" width="360" height="210" rx="12" fill="#ffffff" stroke="#d9aa4f" stroke-width="2"/>
+
+    <path d="M332 100 H668 Q680 100 680 112 V148 H320 V112 Q320 100 332 100 Z" fill="#071526"/>
+
+    <text x="500" y="132" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">USERS</text>
+
+    <rect x="334" y="161" width="332" height="30" rx="5" fill="#f7f2e9"/>
+
+    <text x="348" y="182" font-size="16" font-weight="bold" fill="#8c6826">PK</text>
+
+    <text x="405" y="182" font-size="17" font-weight="bold" fill="#071526">user_id</text>
+
+    <text x="405" y="211" font-size="16" fill="#465568">first_name</text>
+
+    <text x="405" y="236" font-size="16" fill="#465568">last_name</text>
+
+    <text x="405" y="261" font-size="16" fill="#465568">system_role</text>
+
+    <text x="405" y="286" font-size="16" fill="#465568">active</text>
+
+    <!-- SUBMISSIONS TABLE -->
+
+    <rect x="50" y="400" width="380" height="230" rx="12" fill="#ffffff" stroke="#d9aa4f" stroke-width="2"/>
+
+    <path d="M62 400 H418 Q430 400 430 412 V448 H50 V412 Q50 400 62 400 Z" fill="#071526"/>
+
+    <text x="240" y="432" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">SUBMISSIONS</text>
+
+    <rect x="64" y="461" width="352" height="30" rx="5" fill="#f7f2e9"/>
+
+    <text x="78" y="482" font-size="16" font-weight="bold" fill="#8c6826">PK</text>
+
+    <text x="135" y="482" font-size="17" font-weight="bold" fill="#071526">submission_id</text>
+
+    <text x="78" y="512" font-size="16" font-weight="bold" fill="#8c6826">FK</text>
+
+    <text x="135" y="512" font-size="16" fill="#071526">requestor_id</text>
+
+    <text x="135" y="537" font-size="16" fill="#465568">subject</text>
+
+    <text x="135" y="562" font-size="16" fill="#465568">status</text>
+
+    <text x="135" y="587" font-size="16" fill="#465568">submitted_at</text>
+
+    <text x="135" y="612" font-size="16" fill="#465568">validation_notes</text>
+
+    <!-- TICKETS TABLE -->
+
+    <rect x="570" y="400" width="380" height="230" rx="12" fill="#ffffff" stroke="#d9aa4f" stroke-width="2"/>
+
+    <path d="M582 400 H938 Q950 400 950 412 V448 H570 V412 Q570 400 582 400 Z" fill="#071526"/>
+
+    <text x="760" y="432" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">TICKETS</text>
+
+    <rect x="584" y="461" width="352" height="30" rx="5" fill="#f7f2e9"/>
+
+    <text x="598" y="482" font-size="16" font-weight="bold" fill="#8c6826">PK</text>
+
+    <text x="655" y="482" font-size="17" font-weight="bold" fill="#071526">ticket_id</text>
+
+    <text x="598" y="512" font-size="16" font-weight="bold" fill="#8c6826">FK</text>
+
+    <text x="655" y="512" font-size="16" fill="#071526">requestor_id</text>
+
+    <text x="655" y="537" font-size="16" fill="#465568">ticket_number (UNIQUE)</text>
+
+    <text x="655" y="562" font-size="16" fill="#465568">ticket_type</text>
+
+    <text x="655" y="587" font-size="16" fill="#465568">priority</text>
+
+    <text x="655" y="612" font-size="16" fill="#465568">closed_at</text>
+
+    <!-- APPLICATION WORKFLOW -->
+
+    <path d="M440 540 H560" stroke="#a47b30" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+
+    <path d="M550 532 L560 540 L550 548" stroke="#a47b30" stroke-width="3" fill="none"/>
+
+    <text x="500" y="512" text-anchor="middle" font-size="13" font-weight="bold" fill="#465568">Validation</text>
+
+    <text x="500" y="565" text-anchor="middle" font-size="12" fill="#465568">Workflow</text>
+
+    <!-- LEGEND -->
+
+    <text x="500" y="658" text-anchor="middle" font-size="14" fill="#465568">PK = Primary Key | FK = Foreign Key | 0..* = Zero or Many</text>
+
+    <text x="500" y="678" text-anchor="middle" font-size="12" fill="#465568">Solid lines: database relationships | Dashed arrow: application workflow</text>
+
+  </g>
+
+</svg>

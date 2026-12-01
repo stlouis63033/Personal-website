@@ -1,0 +1,276 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200">
+
+  <defs>
+
+    <marker id="arrow" markerWidth="10" markerHeight="10"
+            refX="8" refY="3" orient="auto">
+      <path d="M0 0 L8 3 L0 6 Z" fill="#a47b30"/>
+    </marker>
+
+  </defs>
+
+  <rect width="1000" height="1200" rx="20" fill="#f7f2e9"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <!-- TITLE -->
+
+    <text x="500" y="42" text-anchor="middle"
+          font-size="28" font-weight="bold" fill="#071526">
+      Request Management Workflow
+    </text>
+
+    <text x="500" y="70" text-anchor="middle"
+          font-size="15" fill="#465568">
+      3M Command Support Hub
+    </text>
+
+    <!-- CONNECTORS -->
+
+    <g stroke="#a47b30" stroke-width="3"
+       fill="none" marker-end="url(#arrow)">
+
+      <path d="M500 180 V215"/>
+
+      <path d="M500 295 V330"/>
+
+      <path d="M330 400 H175 V460"/>
+
+      <path d="M670 400 H825 V460"/>
+
+      <path d="M175 540 H35 V255 H320"/>
+
+    </g>
+
+    <!-- PLANNED WORKFLOW CONNECTORS -->
+
+    <g stroke="#a47b30" stroke-width="3"
+       stroke-dasharray="7 5" fill="none"
+       marker-end="url(#arrow)">
+
+      <path d="M500 470 V510"/>
+
+      <path d="M500 590 V625"/>
+
+      <path d="M500 705 V740"/>
+
+      <path d="M500 820 V855"/>
+
+      <path d="M500 935 V970"/>
+
+    </g>
+
+    <!-- STEP 1 -->
+
+    <rect x="320" y="100" width="360" height="80"
+          rx="12" fill="#071526" stroke="#d9aa4f"
+          stroke-width="2"/>
+
+    <text x="500" y="132" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#ffffff">
+      Request Submission
+    </text>
+
+    <text x="500" y="157" text-anchor="middle"
+          font-size="14" fill="#e4c47d">
+      Requestor submits information
+    </text>
+
+    <!-- STEP 2 -->
+
+    <rect x="320" y="215" width="360" height="80"
+          rx="12" fill="#071526" stroke="#d9aa4f"
+          stroke-width="2"/>
+
+    <text x="500" y="247" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#ffffff">
+      Validation Queue
+    </text>
+
+    <text x="500" y="272" text-anchor="middle"
+          font-size="14" fill="#e4c47d">
+      3M Office reviews submission
+    </text>
+
+    <!-- DECISION -->
+
+    <polygon points="500,330 670,400 500,470 330,400"
+             fill="#d9aa4f" stroke="#a47b30"
+             stroke-width="2"/>
+
+    <text x="500" y="392" text-anchor="middle"
+          font-size="19" font-weight="bold" fill="#071526">
+      Validation
+    </text>
+
+    <text x="500" y="415" text-anchor="middle"
+          font-size="19" font-weight="bold" fill="#071526">
+      Decision
+    </text>
+
+    <!-- DECISION LABELS -->
+
+    <text x="245" y="387" text-anchor="middle"
+          font-size="14" font-weight="bold" fill="#465568">
+      More Information
+    </text>
+
+    <text x="755" y="387" text-anchor="middle"
+          font-size="14" font-weight="bold" fill="#465568">
+      Rejected
+    </text>
+
+    <text x="515" y="493"
+          font-size="14" font-weight="bold" fill="#465568">
+      Approved
+    </text>
+
+    <!-- MORE INFORMATION -->
+
+    <rect x="55" y="460" width="240" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2"/>
+
+    <text x="175" y="491" text-anchor="middle"
+          font-size="17" font-weight="bold" fill="#071526">
+      Request Clarification
+    </text>
+
+    <text x="175" y="516" text-anchor="middle"
+          font-size="13" fill="#465568">
+      Obtain additional information
+    </text>
+
+    <!-- REJECTED -->
+
+    <rect x="705" y="460" width="240" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2"/>
+
+    <text x="825" y="491" text-anchor="middle"
+          font-size="17" font-weight="bold" fill="#071526">
+      Submission Rejected
+    </text>
+
+    <text x="825" y="516" text-anchor="middle"
+          font-size="13" fill="#465568">
+      Document reason and end request
+    </text>
+
+    <!-- STEP 3 -->
+
+    <rect x="320" y="510" width="360" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2" stroke-dasharray="7 5"/>
+
+    <text x="500" y="542" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#071526">
+      Official Ticket Creation
+    </text>
+
+    <text x="500" y="567" text-anchor="middle"
+          font-size="14" fill="#465568">
+      Assign unique ticket number
+    </text>
+
+    <!-- STEP 4 -->
+
+    <rect x="320" y="625" width="360" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2" stroke-dasharray="7 5"/>
+
+    <text x="500" y="657" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#071526">
+      Personnel Assignment
+    </text>
+
+    <text x="500" y="682" text-anchor="middle"
+          font-size="14" fill="#465568">
+      Evaluate workload, expertise and availability
+    </text>
+
+    <!-- STEP 5 -->
+
+    <rect x="320" y="740" width="360" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2" stroke-dasharray="7 5"/>
+
+    <text x="500" y="772" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#071526">
+      Progress Monitoring
+    </text>
+
+    <text x="500" y="797" text-anchor="middle"
+          font-size="14" fill="#465568">
+      Track updates and 72-hour reminders
+    </text>
+
+    <!-- STEP 6 -->
+
+    <rect x="320" y="855" width="360" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2" stroke-dasharray="7 5"/>
+
+    <text x="500" y="887" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#071526">
+      Resolution and Closure
+    </text>
+
+    <text x="500" y="912" text-anchor="middle"
+          font-size="14" fill="#465568">
+      Document outcome and completion time
+    </text>
+
+    <!-- STEP 7 -->
+
+    <rect x="320" y="970" width="360" height="80"
+          rx="12" fill="#ffffff" stroke="#a47b30"
+          stroke-width="2" stroke-dasharray="7 5"/>
+
+    <text x="500" y="1002" text-anchor="middle"
+          font-size="20" font-weight="bold" fill="#071526">
+      Performance Evaluation
+    </text>
+
+    <text x="500" y="1027" text-anchor="middle"
+          font-size="14" fill="#465568">
+      Analyze efficiency, workload and accuracy
+    </text>
+
+    <!-- LEGEND -->
+
+    <rect x="145" y="1090" width="710" height="80"
+          rx="10" fill="#ffffff" stroke="#d9aa4f"/>
+
+    <rect x="175" y="1110" width="24" height="18"
+          rx="3" fill="#071526"/>
+
+    <text x="210" y="1124" font-size="14" fill="#465568">
+      Implemented components
+    </text>
+
+    <rect x="525" y="1110" width="24" height="18"
+          rx="3" fill="#d9aa4f"/>
+
+    <text x="560" y="1124" font-size="14" fill="#465568">
+      Decision logic
+    </text>
+
+    <rect x="175" y="1140" width="24" height="18"
+          rx="3" fill="#ffffff" stroke="#a47b30"
+          stroke-dasharray="4 3"/>
+
+    <text x="210" y="1154" font-size="14" fill="#465568">
+      Planned functionality
+    </text>
+
+    <rect x="525" y="1140" width="24" height="18"
+          rx="3" fill="#ffffff" stroke="#a47b30"/>
+
+    <text x="560" y="1154" font-size="14" fill="#465568">
+      Alternative workflow outcomes
+    </text>
+
+  </g>
+
+</svg>

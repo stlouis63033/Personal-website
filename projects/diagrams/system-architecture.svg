@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660">
+
+  <rect width="900" height="660" rx="20" fill="#f7f2e9"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <text x="450" y="42" text-anchor="middle" font-size="26" font-weight="bold" fill="#071526">System Architecture</text>
+
+    <rect x="90" y="70" width="720" height="110" rx="14" fill="#071526"/>
+    <rect x="90" y="70" width="8" height="110" rx="4" fill="#d9aa4f"/>
+    <circle cx="145" cy="125" r="28" fill="#d9aa4f"/>
+    <text x="145" y="132" text-anchor="middle" font-size="20" font-weight="bold" fill="#071526">01</text>
+    <text x="200" y="115" font-size="25" font-weight="bold" fill="#ffffff">Presentation Layer</text>
+    <text x="200" y="146" font-size="18" fill="#dbe3ec">Streamlit · Forms · User Interface</text>
+
+    <path d="M450 185 L450 215 M440 195 L450 185 L460 195 M440 205 L450 215 L460 205" stroke="#d9aa4f" stroke-width="3" fill="none"/>
+
+    <rect x="90" y="220" width="720" height="110" rx="14" fill="#071526"/>
+    <rect x="90" y="220" width="8" height="110" rx="4" fill="#d9aa4f"/>
+    <circle cx="145" cy="275" r="28" fill="#d9aa4f"/>
+    <text x="145" y="282" text-anchor="middle" font-size="20" font-weight="bold" fill="#071526">02</text>
+    <text x="200" y="265" font-size="25" font-weight="bold" fill="#ffffff">Business Logic Layer</text>
+    <text x="200" y="296" font-size="18" fill="#dbe3ec">Python · Validation · Workflow Rules</text>
+
+    <path d="M450 335 L450 365 M440 345 L450 335 L460 345 M440 355 L450 365 L460 355" stroke="#d9aa4f" stroke-width="3" fill="none"/>
+
+    <rect x="90" y="370" width="720" height="110" rx="14" fill="#071526"/>
+    <rect x="90" y="370" width="8" height="110" rx="4" fill="#d9aa4f"/>
+    <circle cx="145" cy="425" r="28" fill="#d9aa4f"/>
+    <text x="145" y="432" text-anchor="middle" font-size="20" font-weight="bold" fill="#071526">03</text>
+    <text x="200" y="415" font-size="25" font-weight="bold" fill="#ffffff">Data Access Layer</text>
+    <text x="200" y="446" font-size="18" fill="#dbe3ec">SQL Queries · Connections · Transactions</text>
+
+    <path d="M450 485 L450 515 M440 495 L450 485 L460 495 M440 505 L450 515 L460 505" stroke="#d9aa4f" stroke-width="3" fill="none"/>
+
+    <rect x="90" y="520" width="720" height="110" rx="14" fill="#071526"/>
+    <rect x="90" y="520" width="8" height="110" rx="4" fill="#d9aa4f"/>
+    <circle cx="145" cy="575" r="28" fill="#d9aa4f"/>
+    <text x="145" y="582" text-anchor="middle" font-size="20" font-weight="bold" fill="#071526">04</text>
+    <text x="200" y="565" font-size="25" font-weight="bold" fill="#ffffff">Database Layer</text>
+    <text x="200" y="596" font-size="18" fill="#dbe3ec">SQLite · Users · Submissions · Tickets</text>
+
+  </g>
+
+</svg>

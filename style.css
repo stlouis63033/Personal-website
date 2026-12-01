@@ -973,3 +973,49 @@ body {
     transform: none;
   }
 }
+/* =========================================
+   PORTFOLIO PROJECT BUTTONS
+   ========================================= */
+
+.portfolio-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.portfolio-card .project-status {
+    margin-top: auto;
+}
+
+.portfolio-card .project-link {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 18px;
+    padding: 12px 18px;
+    background: #071526;
+    color: #ffffff;
+    border: 1px solid #071526;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+.portfolio-card .project-link:hover {
+    background: #d9aa4f;
+    color: #071526;
+    border-color: #d9aa4f;
+}
+
+.portfolio-card .project-link:focus-visible {
+    outline: 3px solid #d9aa4f;
+    outline-offset: 3px;
+}
+/* =========================================
+   PORTFOLIO LAYOUT REFINEMENT
+   ========================================= */
+
